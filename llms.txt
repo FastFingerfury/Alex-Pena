@@ -1,0 +1,27 @@
+# Alex Peña, Graphic Designer
+
+> Graphic designer based in Dandridge, Tennessee (Knoxville area), open to remote work. 20+ years in packaging, brand identity, email marketing, print and 3D product mockups. Bilingual in English and Spanish.
+
+- Email: mangachasers@gmail.com
+- LinkedIn: https://www.linkedin.com/in/mangachasers
+- Resume (PDF): https://fastfingerfury.github.io/Alex-Pena/resume/Alex-Pena-Graphic-Designer-Resume.pdf
+
+## Projects
+
+- [Whisk & Pin: Granola Packaging Range](https://fastfingerfury.github.io/Alex-Pena/work/whisk-and-pin/): A packaging range for handmade granola and muesli from Whisk & Pin in Katoomba, Australia. I designed the pack artwork, including nutrition panels and hand-drawn ingredient illustrations, and built the photoreal 3D renders in Blender to present the range before print.
+- [NVIDIA Titan RTX: Packaging & Email Campaign](https://fastfingerfury.github.io/Alex-Pena/work/nvidia-titan-rtx/): Retail box design for the NVIDIA Titan RTX graphics card in black and gold, with an exploded view of the card and feature callouts on the back. The campaign also included a promotional email for Titan RTX and GeForce RTX cards.
+- [Klipsch: Packaging, Brochure & Email](https://fastfingerfury.github.io/Alex-Pena/work/klipsch/): Packaging for the Klipsch Reference Theater Pack, a Professional Series brochure for architectural speakers, and an email for the Heritage Wireless speakers.
+- [Everyday Interview Tips: Brand Identity](https://fastfingerfury.github.io/Alex-Pena/work/everyday-interview-tips/): Visual identity for an online interview-preparation platform. I created the owl mascot logo and carried it through business cards, a bifold brochure and the cover of the book Ace Your Job Interview.
+- [Miel: Honey Logo & Packaging](https://fastfingerfury.github.io/Alex-Pena/work/miel-honey/): Logo concepts and packaging for Miel, a honey brand: a jar and a hexagonal black gift box with gold bee and honeycomb line art.
+- [Cova Coffee: Coffee Bag Packaging](https://fastfingerfury.github.io/Alex-Pena/work/cova-coffee/): Coffee bag packaging for Cova Organic Coffee’s decaf range: a brown coffee-bean pattern and a clean white dark-roast version.
+- [Bubs: Infant Formula Packaging & Flyer](https://fastfingerfury.github.io/Alex-Pena/work/bubs/): Tin packaging for Bubs goat infant formula and Bubs Organic grass-fed toddler milk, plus a flyer for the Bubs Kindi Farm event at Westfield Chatswood.
+- [NXN: Handbag Collection](https://fastfingerfury.github.io/Alex-Pena/work/nxn/): A handbag collection for NXN, from pencil concept sketches to six colorways and production spec sheets with dimensions, materials and hardware notes.
+- [CapriLac: Social Media Ads](https://fastfingerfury.github.io/Alex-Pena/work/caprilac/): Social media ads for CapriLac goat milk powder in square and story formats, built around farm imagery, the Made in Australia message and clear product benefits.
+- [Tenderous: Skincare Packaging Render](https://fastfingerfury.github.io/Alex-Pena/work/tenderous/): Packaging design and a 3D render of the pink Tenderous skincare range: a tube, a jar, a serum bottle and a box, staged on pink blocks.
+- [Robert Timms: Coffee Packaging](https://fastfingerfury.github.io/Alex-Pena/work/robert-timms/): Packaging for Robert Timms coffee: a Royal Special ground coffee pack and a full-bodied granulated coffee jar.
+- [DC Shoes: Shoe Box Design](https://fastfingerfury.github.io/Alex-Pena/work/dc-shoes/): A shoe box for DC Shoes in black, gray and yellow, shown as a flat dieline and as assembled boxes.
+- [Morphe: Email Newsletter](https://fastfingerfury.github.io/Alex-Pena/work/morphe/): A promotional email newsletter for Morphe cosmetics featuring lip products, brushes and eyeshadow palettes, with a collage section and shop links.
+- [Alpine Trail Running: Email Design](https://fastfingerfury.github.io/Alex-Pena/work/alpine-trail-running/): Two versions of a Born in the Alps email for trail running shoes featuring the Merrell range: one on a gray mountain background and one with a snowy hero image.
+- [Kirstin Ash: Email & Jewelry Drawings](https://fastfingerfury.github.io/Alex-Pena/work/kirstin-ash/): A promotional email for Kirstin Ash jewelry featuring the Island Palm spinner necklace, plus a sketchbook page of hand-drawn ring, pendant and earring designs.
+- [Grand Dental: Character Illustrations](https://fastfingerfury.github.io/Alex-Pena/work/grand-dental/): A character series for Grand Dental: Dr. Max Kim teaching children how to brush their teeth, with short, friendly captions.
+- [Logo Collection: Identity Marks](https://fastfingerfury.github.io/Alex-Pena/work/logo-collection/): A selection of logos and identity marks for dental, dairy, music, consulting and lifestyle brands, including concepts for Samaritan Dental Care and the construction grid for Fractional.

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fastfingerfury.github.io/Alex-Pena/sitemap.xml
